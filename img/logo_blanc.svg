@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="288"
+     height="255"
+     viewBox="0 0 288 255">
+
+    <g id="panda" fill="#6b2a0c">
+
+        <path d="
+            M25,41
+            L20,53 L20,67 L23,75 L28,82 L34,87 L40,90
+            L50,91 L54,93
+            L55,245 L88,244 L89,178
+            L92,173 L105,162 L113,158 L126,155
+            L135,149 L140,142 L142,136 L144,106
+            L146,106
+            L195,172 L195,184 L191,191 L183,199
+            L183,201 L216,245 L252,244
+            L252,100
+            L243,88 L230,75 L223,70 L206,63
+            L195,63 L179,70 L170,80 L166,93
+            L167,110 L173,126 L173,129
+            L171,130
+            L117,55
+            L85,55
+            L77,39 L71,33 L59,28 L41,29
+            L33,33 Z
+        "/>
+
+        <circle cx="52" cy="60" r="32"/>
+
+        <path d="
+            M240,12
+            C227,18 219,28 219,40
+            L238,57
+            L256,75
+            C270,71 281,59 283,45
+            C285,28 274,14 259,11
+            C252,10 246,10 240,12 Z
+        "/>
+
+    </g>
+
+    <path fill="#ffffff" d="
+        M106,118
+        C112,118 117,122 117,128
+        C117,136 109,144 99,149
+        C94,151 90,153 88,150
+        C86,146 87,139 90,133
+        C94,124 100,118 106,118 Z
+    "/>
+
+    <path fill="#ffffff" d="
+        M207,110
+        C215,110 222,115 226,122
+        C229,128 230,135 228,140
+        C227,143 224,143 220,141
+        C211,138 202,133 197,127
+        C193,122 194,117 198,114
+        C201,112 204,110 207,110 Z
+    "/>
+
+
+    <path fill="#6b2a0c" d="
+        M140,164
+        C149,165 160,165 175,162
+        C173,169 167,176 160,178
+        C152,177 145,172 140,164 Z
+    "/>
+
+    <path
+        d="M159,178
+           C159,185 155,190 149,191
+           C145,191 141,189 139,187
+           M160,178
+           C160,185 165,190 171,191
+           C175,191 179,189 181,187"
+        fill="none"
+        stroke="#6b2a0c"
+        stroke-width="4"
+        stroke-linecap="round"
+    />
+
+    <style>
+        #panda {
+            animation:
+                apparition 1.5s ease-out forwards,
+                mouvement 4s ease-in-out 1.5s infinite;
+            transform-origin: center;
+        }
+
+        @keyframes apparition {
+            from {
+                opacity: 0;
+                transform: scale(0.7);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes mouvement {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            25% {
+                transform: rotate(-3deg);
+            }
+
+            50% {
+                transform: rotate(3deg);
+            }
+
+            75% {
+                transform: rotate(-2deg);
+            }
+
+            100% {
+                transform: rotate(0deg);
+            }
+        }
+    </style>
+
+</svg>

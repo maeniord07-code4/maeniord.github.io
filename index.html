@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maé Niord — Portfolio</title>
+  <meta name="description" content="Portfolio de Maé Niord, étudiante en BUT MMI : communication, événementiel et gestion de projet. Stage recherché du 5 avril au 18 juin.">
+  <link rel="icon" href="img/logo_blanc.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Anton&family=Grand+Hotel&family=Libre+Caslon+Text&family=Archivo:wght@700;800;900&family=Caveat:wght@500;700&family=Instrument+Serif:ital@0;1&family=Londrina+Outline&family=Outfit:wght@200;300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/accueil.css">
+</head>
+<body>
+
+<!-- ============ EN-TÊTE ============ -->
+<header class="tete" id="tete">
+  <a href="#accueil" class="logo" id="logo" aria-label="Maé Niord, retour à l'accueil">
+    <img class="logo__img" src="img/logo_blanc.svg" alt="">
+  </a>
+  <nav class="nav" aria-label="Menu">
+    <a href="#zone-projets" data-zone="projets">Projets</a>
+    <a href="#zone-experiences" data-zone="experiences">Experience</a>
+    <a href="#contact" data-aller>Contacts</a>
+  </nav>
+  <a href="img/cv.pdf" class="cv" download>Mon CV</a>
+</header>
+
+<main>
+
+<!-- ============ ACCUEIL : NIORD, puis on plonge dans le O ============ -->
+<section class="accueil" id="accueil" data-bg="#ffffff">
+  <div class="accueil__scene" id="scene0">
+  <h1 class="nom" id="nom" aria-label="Niord"><span aria-hidden="true">N</span><span aria-hidden="true">I</span><span id="lettreO" aria-hidden="true">O</span><span aria-hidden="true">R</span><span aria-hidden="true">D</span><i class="nom__base" id="base"></i></h1>
+
+  <p class="accroche">Recherche de stage – du 5 avril au 18 juin</p>
+  <img class="herbe" src="img/herbe_accueil.png" alt="" draggable="false">
+  <img class="signature" src="img/nom_accueil.png" alt="Maé" draggable="false">
+  <button class="scrolle" id="scrolle" type="button">Scrolle pour voir plus <span class="scrolle__rond" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v13M6 12l6 6 6-6"/></svg></span></button>
+
+  <!-- l'autre monde, derrière les lettres : le ciel, l'île, et les nuages qu'on traverse -->
+  <div class="carte" id="carte">
+    <div class="carte__monde" id="monde">
+      <div class="carte__plateau" id="plateau">
+        <img class="carte__ile" src="img/carte/carte.png" alt="" draggable="false">
+        <a class="lieu" href="#zone-projets" data-zone="projets" aria-label="Le château : mes projets" style="--x:69.5%;--y:29%;--w:27.9%;--i:0">
+          <span class="lieu__nom" style="--nx:132%;--ny:58%" aria-hidden="true">Mes Projets</span><span class="lieu__ombre"></span><img src="img/carte/chateau.png" alt="" draggable="false">
+        </a>
+        <a class="lieu" href="#zone-competences" data-zone="competences" aria-label="Le haricot : mes compétences" style="--x:19.5%;--y:51%;--w:29%;--i:1">
+          <span class="lieu__nom" style="--nx:-14%;--ny:40%" aria-hidden="true">Mes Compétences</span><span class="lieu__ombre"></span><img src="img/carte/haricots.png" alt="" draggable="false">
+        </a>
+        <a class="lieu" href="#zone-experiences" data-zone="experiences" aria-label="Le grimoire : mes expériences" style="--x:26.5%;--y:107%;--w:27.9%;--i:2">
+          <span class="lieu__nom" style="--nx:-26%;--ny:72%" aria-hidden="true">Mes Expériences</span><span class="lieu__ombre"></span><img src="img/carte/grimoire.png" alt="" draggable="false">
+        </a>
+        <a class="lieu" href="#contact" data-aller aria-label="Le parchemin : me contacter" style="--x:81%;--y:96%;--w:25.6%;--i:3">
+          <span class="lieu__nom" style="--nx:106%;--ny:46%" aria-hidden="true">Me Contacter</span><span class="lieu__ombre"></span><img src="img/carte/parchemin.png" alt="" draggable="false">
+        </a>
+      </div>
+    </div>
+    <div class="nuages" id="nuages" aria-hidden="true"></div>
+    <div class="voile" id="voile" aria-hidden="true"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ LES ZONES : elles s'ouvrent par-dessus la carte, en cercle depuis le dessin cliqué ============ -->
+
+<!-- Le haricot : mes compétences -->
+<section class="zone" id="zone-competences" hidden role="dialog" aria-modal="true" aria-labelledby="tCompet">
+  <button class="zone__retour" type="button" data-fermer><span aria-hidden="true">←</span> Retour à la carte</button>
+  <h2 class="sr-only" id="tCompet" tabindex="-1">Mes compétences</h2>
+
+  <div class="compet" id="compet">
+    <figure class="compet__perso" id="competPerso">
+      <img src="img/haricot_perso.png" alt="Moi qui grimpe le long d'un haricot magique, entourée d'un ordinateur, d'une palette, d'un globe et d'un clap de cinéma" draggable="false">
+    </figure>
+
+    <!-- --cx / --cy : le point de l'objet relié, en % de l'illustration -->
+    <article class="savoir savoir--g" style="--cx:20%;--cy:28%;--i:0">
+      <h3 class="savoir__titre">Communication</h3>
+      <p>Construire une stratégie, analyser l'existant, écrire pour les réseaux et mener un projet de l'idée jusqu'au jour&nbsp;J.</p>
+      <div class="outils" data-outils="canva figma notion wordpress"></div>
+    </article>
+    <article class="savoir savoir--g" style="--cx:14%;--cy:65%;--i:1">
+      <h3 class="savoir__titre">Création graphique</h3>
+      <p>Affiches, flyers, logos, livrets, infographies&nbsp;: du print au digital, en respectant une charte.</p>
+      <div class="outils" data-outils="ai ps id"></div>
+    </article>
+    <article class="savoir savoir--d" style="--cx:83%;--cy:45%;--i:2">
+      <h3 class="savoir__titre">Langues</h3>
+      <p>Le français est ma langue maternelle. Je parle anglais (niveau C1) et j'ai des bases en allemand (niveau A2).</p>
+      <div class="outils" data-outils="fr en de"></div>
+    </article>
+    <article class="savoir savoir--d" style="--cx:70%;--cy:71%;--i:3">
+      <h3 class="savoir__titre">Vidéo</h3>
+      <p>Repérage, lumière, cadrage, interview… puis dérushage, montage et habillage.</p>
+      <div class="outils" data-outils="pr davinci"></div>
+    </article>
+
+    <svg class="compet__fils" id="competFils" aria-hidden="true"></svg>
+  </div>
+</section>
+
+<!-- Le grimoire : mes expériences, rangées comme des livres sur une étagère (de 2023 à 2026) -->
+<section class="zone zone--biblio" id="zone-experiences" hidden role="dialog" aria-modal="true" aria-labelledby="tExp">
+  <button class="zone__retour" type="button" data-fermer><span aria-hidden="true">←</span> Retour à la carte</button>
+  <h2 class="sr-only" id="tExp" tabindex="-1">Mes expériences</h2>
+
+  <div class="biblio" id="biblio">
+    <!-- les livres sont posés par le script (js/accueil.js, EXPERIENCES) -->
+    <div class="etagere" id="etagere" role="list" aria-label="Mes expériences, de la plus ancienne à la plus récente"></div>
+    <div class="planche" aria-hidden="true"></div>
+    <div class="biblio__legende">
+      <span>2023</span>
+      <p>clique et scrolle pour lire</p>
+      <span>2026</span>
+    </div>
+    <!-- sur téléphone, la fiche du livre ouvert s'affiche ici -->
+    <div class="biblio__fiche" id="biblioFiche" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- Le château du géant : mes projets, accrochés comme des tableaux dans une galerie -->
+<section class="zone zone--galerie" id="zone-projets" hidden role="dialog" aria-modal="true" aria-labelledby="tProjets">
+  <button class="zone__retour" type="button" data-fermer><span aria-hidden="true">←</span> Retour à la carte</button>
+  <h2 class="sr-only" id="tProjets" tabindex="-1">Mes projets</h2>
+
+  <div class="galerie" id="galerie">
+    <div class="cimaise" aria-hidden="true"></div>
+    <!-- les tableaux sont accrochés par le script (js/accueil.js, PROJETS) -->
+    <div class="galerie__piste" id="galeriePiste" role="list" aria-label="Mes projets"></div>
+  </div>
+  <div class="galerie__legende" aria-hidden="true">
+    <span class="galerie__compteur" id="galerieCompteur">01 / 05</span>
+    <p>scrolle pour visiter, clique pour entrer</p>
+    <span class="galerie__barre"><i id="galerieBarre"></i></span>
+  </div>
+
+  <!-- la page d'un projet : on y entre en zoomant dans le tableau -->
+  <article class="projet" id="projet" hidden aria-labelledby="projetTitre">
+    <div class="projet__visuel" id="projetVisuel"></div>
+    <div class="projet__texte" id="projetTexte"></div>
+  </article>
+</section>
+
+</main>
+
+<script src="js/accueil.js" defer></script>
+</body>
+</html>
